@@ -40,10 +40,11 @@ const projects = [
 		title: "REFUNDMANAGER",
 		description: "Full-stack refund tracker: Angular + .NET + Postgres.",
 		tags: ["ANGULAR", ".NET", "POSTGRES"],
-		status: "IN PROGRESS",
+		status: "LIVE",
 		thumbnail: "assets/refundmanager.png",
 		actions: [
-			{ label: "VIEW PROJECT", href: "projects/refundmanager.html" }
+			{ label: "LIVE", href: "https://refund-manager-bz28.netlify.app/", external: true },
+			{ label: "VIEW PROJECT", href: "projects/refundmanager.html", secondary: true }
 		]
 	}),
 ]
