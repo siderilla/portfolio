@@ -25,7 +25,7 @@ body {
 .detail-main {
 	max-width: 700px;
 	margin: 0 auto;
-	padding: 1rem 1.5rem 3rem;
+	padding: 1rem 1.5rem calc(3rem + var(--footer-h, 2.8rem));
 }
 
 .detail-title {
@@ -47,6 +47,32 @@ body {
 	color: rgb(153, 0, 255);
 	letter-spacing: 0.1em;
 	margin: 0 0 0.3rem;
+}
+
+.detail-intro {
+	position: relative;
+	left: 50%;
+	width: 100vw;
+	margin-left: -50vw;
+	margin-bottom: 2rem;
+	box-sizing: border-box;
+
+	background: rgb(27, 27, 30);
+	padding: 2rem 0;
+}
+
+.detail-intro-inner {
+	max-width: 700px;
+	margin: 0 auto;
+	padding: 0 1.5rem;
+}
+
+.detail-intro-inner .detail-description:last-child {
+	margin-bottom: 0;
+}
+
+.detail-intro-inner > *:first-child {
+	margin-top: 0;
 }
 
 .detail-subtitle {

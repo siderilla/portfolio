@@ -131,9 +131,11 @@ body {
 	position: absolute;
 	top: 0;
 	left: 0;
+	box-sizing: border-box;
 
 	width: 100vw;
 	height: 100vh;
+	padding-bottom: var(--footer-h);
 
 	display: flex;
 	flex-direction: column;
@@ -163,7 +165,7 @@ header nav {
 	gap: 3rem;
 	padding: 2rem;
 
-	font-size: 0.8rem;
+	font-size: 0.7rem;
 }
 
 .nav-item {
@@ -240,7 +242,7 @@ header nav {
 		gap: 1rem;
 		padding: 1rem;
 
-		font-size: 0.55rem;
+		font-size: 0.7rem;
 
 		flex-wrap: wrap;
 	}
